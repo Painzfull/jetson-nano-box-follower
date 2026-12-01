@@ -1,0 +1,8 @@
+# Dataset is not included in this repository.
+# Point `path` at your own copy, laid out as train/images, train/labels, etc.
+path: ./dataset
+train: images/train
+val: images/val
+
+nc: 3
+names: ['box', 'qr', 'box1']
